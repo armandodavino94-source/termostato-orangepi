@@ -1,3 +1,4 @@
+Guida completa: [GUIDA.md](GUIDA.md)
 # Termostato per caldaia con Orange Pi Zero 3
 
 Sostituisce il termostato ambiente della caldaia autonoma. Offre:
