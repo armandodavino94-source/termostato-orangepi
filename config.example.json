@@ -1,0 +1,45 @@
+{
+  "sensor": {
+    "type": "sht3x",
+    "i2c_bus": 2,
+    "address": "0x44",
+    "offset": 0.0
+  },
+  "relay": {
+    "chip": "auto",
+    "line": 71,
+    "active_low": false
+  },
+  "control": {
+    "hysteresis": 0.3,
+    "min_setpoint": 5.0,
+    "max_setpoint": 28.0,
+    "default_setpoint": 20.0,
+    "eco_setpoint": 17.0,
+    "antifreeze": 5.0,
+    "min_on_seconds": 180,
+    "min_off_seconds": 180,
+    "read_interval_seconds": 10,
+    "sensor_timeout_seconds": 300
+  },
+  "web": {
+    "host": "0.0.0.0",
+    "port": 8080
+  },
+  "display": {
+    "standby_minutes": 5,
+    "standby_clock": true
+  },
+  "home_assistant": {
+    "url": "",
+    "return_to_thermostat_seconds": 300,
+    "preload": false
+  },
+  "sinric": {
+    "enabled": false,
+    "app_key": "INCOLLA-QUI-APP-KEY",
+    "app_secret": "INCOLLA-QUI-APP-SECRET",
+    "device_id": "INCOLLA-QUI-DEVICE-ID",
+    "temperature_interval_seconds": 120
+  }
+}
